@@ -1,7 +1,7 @@
 Welcome to the tugpgp wiki!
 
 
-The `OpenPGP key` generated via this application will have a primary with signing and certification capability, and one subkey  for `encryption` and one for `authentication`. By default the keys will have 1 year of expiry.
+The `OpenPGP key` generated via this application will have a `RSA4096` primary key with signing and certification capability, and one subkey  for `encryption` and one for `authentication`. By default the keys will have 1 year of expiry.
 
 
 ## User Guide
