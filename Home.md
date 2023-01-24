@@ -3,7 +3,7 @@ Welcome to the tugpgp wiki!
 
 The `OpenPGP key` generated via this application will have a `RSA4096` primary key with signing and certification capability, and one subkey  for `encryption` and one for `authentication`. By default the keys will have 1 year of expiry.
 
-We tested it against Yubikey5.
+We tested it against Yubikey5 and Yubikey 4. It will also disable OTP application in your Yubikey.
 
 
 ## User Guide
