@@ -26,3 +26,5 @@ Now we will update the subkeys' expiry dates. Touch the Yubikey when flashing.
 Now saving the data.
 Updated key saved as updated_252B343A7538A684DE2659BBAAC5B45BE25E88D2.pub
 ```
+
+After this you will have import the updated key to your `GPG`. `$ gpg --import updated_252B343A7538A684DE2659BBAAC5B45BE25E88D2.pub `
