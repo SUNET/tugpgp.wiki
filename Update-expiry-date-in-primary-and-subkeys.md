@@ -18,7 +18,7 @@ Subkey: A3739360BCFB5683A07209363D9486CA1EBB91AD expiring on: 2025-10-04 13:40:1
 Subkey: E09E5D028DB93196E2FC0CC3E5E57A0FE60E0963 expiring on: 2025-10-04 13:40:10 of type: authentication
 If all looks good, entter YES : YES
 
-Enter new expiry date YYYY-MM-DD: 2027-01-2
+Enter new expiry date YYYY-MM-DD: 2027-01-02
 Now connect the Yubikey and make sure you have only one Yubikey inserted. Press Enter when ready.
 Enter your Yubikey PIN: 
 First we will have update the primary key's expiry date. Touch the Yubikey when flashing.
