@@ -5,6 +5,12 @@ The `OpenPGP key` generated via this application will have a `RSA4096` primary k
 
 We tested it against Yubikey5 and Yubikey 4. It will also disable OTP application in your Yubikey.
 
+You can download the latest [1.3.1beta version](https://kushaldas.in/tugpgp.bin) for Linux. It should work from Ubuntu 22.04 and above versions.
+
+```
+9104baaff577f97b153ea34417a10fad65938074  tugpgp.bin
+```
+
 
 ## User Guide
 
