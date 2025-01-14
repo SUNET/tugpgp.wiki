@@ -8,10 +8,13 @@ The touch method is `Fixed` for `decryption` and `signature`, for `ssh authentic
 
 We tested it against Yubikey5 and Yubikey 4. It will also disable OTP application in your Yubikey.
 
-You can download the latest [1.3.1beta version](https://kushaldas.in/tugpgp.bin) for Linux. It should work from Ubuntu 22.04 and above versions.
+You can download the latest [1.3.1beta version](https://kushaldas.in/tugpgp.bin) for Linux. It should work from Ubuntu 22.04 and above versions. We also have the [dmg](https) for Apple Silicon Macs.
+
+Verify the `sha256sum` of the files before executing.
 
 ```
-9104baaff577f97b153ea34417a10fad65938074  tugpgp.bin
+371a1b3914d567d0d2e20b52912064d6a100c32fc4f22835339d5e31e46dde15  tugpgp.bin
+0db42e1f8e3c63a116a5aabf2d37342b411ee97c7f6e4c28efe9b9aceabc114f  Tugpgp-0.1.3a2.dmg
 ```
 
 
