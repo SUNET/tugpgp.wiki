@@ -12,13 +12,13 @@ We tested it against Yubikey5 and Yubikey 4. It will also disable OTP applicatio
 
 ### Via direct standalone application
 
-You can download the latest [1.3.1beta version](https://kushaldas.in/tugpgp.bin) for Linux. It should work from Ubuntu 22.04 and above versions. We also have the [dmg](https://kushaldas.in/Tugpgp-0.1.3a2.dmg) for Apple Silicon Macs.
+You can download the latest [1.3.1beta version](https://kushaldas.in/tugpgp.bin) for Linux. It should work from Ubuntu 22.04 and above versions. We will have the DMG for Apple Silicon Macs, waiting for the Apple signing to be finished.
 
 Verify the `sha256sum` of the files before executing.
 
 ```
 371a1b3914d567d0d2e20b52912064d6a100c32fc4f22835339d5e31e46dde15  tugpgp.bin
-0db42e1f8e3c63a116a5aabf2d37342b411ee97c7f6e4c28efe9b9aceabc114f  Tugpgp-0.1.3a2.dmg
+
 ```
 
 ### Via uv using package from PyPi
