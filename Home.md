@@ -106,3 +106,8 @@ Next, you should import the newly generated key via the command into the tool of
 $ gpg --import ~/5D18C5B6A8A012397201E419ACED1B53D69D4089.pub
 ```
 
+You will also your `ssh` public key in the home directory. Example:
+
+```
+ssh-5D18C5B6A8A012397201E419ACED1B53D69D4089.pub
+```
