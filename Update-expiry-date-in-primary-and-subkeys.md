@@ -30,3 +30,20 @@ Updated key saved as updated_252B343A7538A684DE2659BBAAC5B45BE25E88D2.pub
 After this you will have import the updated key to your `GPG`. 
 
 `$ gpg --import updated_252B343A7538A684DE2659BBAAC5B45BE25E88D2.pub `
+
+## In case of following error
+
+```
+If all looks good, enter YES : YES
+
+Enter new expiry date YYYY-MM-DD: 2026-12-30
+Now connect the Yubikey and make sure you have only one Yubikey inserted. Press Enter when ready.
+Enter your Yubikey PIN: 
+First we will have update the primary key's expiry date. Touch the Yubikey when flashing.
+Traceback (most recent call last):
+  File "./update_expiry.py", line 50, in <module>
+    updated_data_with_primary_key = rjce.update_primary_expiry_on_card(olddata, new_expiry_in_future, PIN)
+johnnycanencrypt.CryptoError: Failed to connect to the card: The smart card cannot be accessed because of other connections outstanding
+```
+
+^^ the above error happens as `gpg` command creates a connection and does not release it. So you will have to disconnect the Yubikey from your system and then reconnect and try again.
