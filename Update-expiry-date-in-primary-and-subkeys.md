@@ -1,9 +1,11 @@
 First create a virtual environment.
 
 ```sh
+git clone https://github.com/SUNET/tugpg
 python3 -m venv .venv
 source .venv/bin/activate
 python3 -m pip install johnnycanencrypt
+cd scripts
 ```
 
 Check the at least `v0.15.0` or greater is installed.
