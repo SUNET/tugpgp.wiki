@@ -1,4 +1,4 @@
-First create a virtual environment.
+First create a virtual environment. You will need Python version `3.13` or below.
 
 ```sh
 git clone https://github.com/SUNET/tugpg
