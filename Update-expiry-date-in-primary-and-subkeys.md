@@ -1,14 +1,16 @@
 First create a virtual environment. You will need Python version `3.13` or below.
 
+You will need Johnnycanencrypt `0.17.0` or newer. (note: it is yet to be released. ping Kushal for help).
+
+
 ```sh
 git clone https://github.com/SUNET/tugpgp
 python3 -m venv .venv
 source .venv/bin/activate
-python3 -m pip install johnnycanencrypt
+python3 -m pip install johnnycanencrypt packaging
 cd scripts
 ```
 
-Check the at least `v0.15.0` or greater is installed.
 
 Have your public key in the same directory you are working on, say `252B343A7538A684DE2659BBAAC5B45BE25E88D2.pub` and then run the `update_expiry.py` with the pub file as argument.
 
