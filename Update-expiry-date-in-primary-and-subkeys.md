@@ -1,6 +1,6 @@
 First create a virtual environment. You will need Python version `3.13` or below.
 
-You will need Johnnycanencrypt `0.17.0` or newer. (note: it is yet to be released. ping Kushal for help).
+You will need Johnnycanencrypt `0.17.0` or newer. 
 
 
 ```sh
