@@ -6,44 +6,15 @@ The `OpenPGP key` generated via this application will have a `RSA4096` primary k
 The touch method is `Fixed` for `decryption` and `signature`, for `ssh authentication` it is of mode `On`. 
 
 
-We tested it against Yubikey5 and Yubikey 4. It will also disable OTP application in your Yubikey.
+We tested it against Yubikey5. It will also disable OTP application in your Yubikey.
 
 ## Installation
 
 ### Via direct standalone application
 
-We have the [0.1.3a2 DMG](https://kushaldas.in/Tugpgp-0.1.3a2.dmg) for Apple Silicon Macs.
+We have the pre-built binaries for Apple Silicon Macs and Debian 13, sid, Ubuntu 25.10 and Fedora 43 in the [latest release](https://github.com/SUNET/tugpgp/releases/tag/v0.3.1)
 
-Verify the `sha256sum` of the files before executing.
-
-```
-7bb5317022a9be9a0096a29b0ce8212657943ee337bf761a74d3838acc8cdcd1  Tugpgp-0.1.3a2.dmg
-
-```
-
-### Via uv using package from PyPi
-
-[uv](https://docs.astral.sh/uv/getting-started/installation/) is a modern tool for Python projects. We can use the same to install and run `tugpgp` on both Mac and Linux.
-
-First install `uv` itself.
-
-```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
-```
-
-Make sure it is at least `0.5.18` version.
-
-```
-$ uv --version
-uv 0.5.18
-```
-
-Then run the application (you need Internet connection for this).
-
-```
-$ uvx tugpgp
-```
-
+The page also has the OpenPGP signatures for anyone to verify against [Kushal's OpenPGP key](https://keys.openpgp.org/vks/v1/by-fingerprint/A85FF376759C994A8A1168D8D8219C8C43F6C5E1).
 
 ## User Guide
 
