@@ -1,3 +1,27 @@
+## New Tugpgp feature
+
+
+Start the application and then click on the "Calendar" icon in left hand side.
+
+<img width="1076" height="820" alt="Screenshot From 2026-04-03 13-32-24" src="https://github.com/user-attachments/assets/2a7a1e62-0852-49a4-bf10-8e04a8ca0d33" />
+
+In the next screen select your OpenPGP public key (you don't need to do this for ssh key) and a new date for expiry.
+
+<img width="1076" height="820" alt="Screenshot From 2026-04-03 13-32-49" src="https://github.com/user-attachments/assets/13d3b553-8118-4e32-bcd4-908aebc809e5" />
+
+Next screen is to verify all the key details, connect the Yubikey and type in the regular  user pin, click on update and make sure to keep touching the Yubikey when it flashes. 
+
+<img width="1076" height="820" alt="Screenshot From 2026-04-03 13-33-02" src="https://github.com/user-attachments/assets/423d97ca-573f-4db6-aab1-1ca8ff2ffb26" />
+
+In the final screen you can see the updated key is saved. You can now import it in your `GnuPG` installation.
+
+
+<img width="1076" height="820" alt="Screenshot From 2026-04-03 13-33-24" src="https://github.com/user-attachments/assets/c22bfce4-ef84-434b-bf28-175453f95da9" />
+
+
+
+## Command line method
+
 First create a virtual environment. You will need Python version `3.13` or below.
 
 You will need Johnnycanencrypt `0.17.0` or newer. 
