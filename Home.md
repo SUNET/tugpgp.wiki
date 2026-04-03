@@ -10,8 +10,6 @@ We tested it against Yubikey5. It will also disable OTP application in your Yubi
 
 ## Installation
 
-### Via direct standalone application
-
 We have the pre-built binaries for Apple Silicon Macs and Debian 13, sid, Ubuntu 25.10 and Fedora 43 in the [latest release](https://github.com/SUNET/tugpgp/releases/tag/v0.3.1)
 
 The page also has the OpenPGP signatures for anyone to verify against [Kushal's OpenPGP key](https://keys.openpgp.org/vks/v1/by-fingerprint/A85FF376759C994A8A1168D8D8219C8C43F6C5E1).
