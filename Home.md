@@ -74,7 +74,7 @@ And then you will reach the final screen, click on "Create backup" and repeat th
 Next, you should import the newly generated key via the command into the tool of your choice.
 
 ```
-$ gpg --import ~/5D18C5B6A8A012397201E419ACED1B53D69D4089.pub
+$ gpg --import PATH_TO_YOUR_PUB_FILE
 ```
 
 You will also your `ssh` public key in the home directory. Example:
