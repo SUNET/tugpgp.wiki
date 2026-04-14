@@ -1,12 +1,12 @@
 Welcome to the tugpgp wiki!
 
 
-The `OpenPGP key` generated via this application will have a `Cv25519` primary key with signing and certification capability, and one subkey  for `encryption` and one for `authentication`. By default the keys will have 1 year of expiry.
+The `OpenPGP key` generated via this application will have a `Cv25519` primary key with signing and certification capability, and one subkey  for `encryption` and one for `authentication`. By default the keys will expire after 2 years.
 
 The touch method is `Fixed` for `decryption` and `signature`, for `ssh authentication` it is of mode `On`. 
 
 
-We tested it against Yubikey5. It will also disable OTP application in your Yubikey.
+We tested it against Yubikey5.
 
 ## Installation
 
