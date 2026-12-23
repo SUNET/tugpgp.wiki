@@ -10,9 +10,8 @@ We tested it against Yubikey5.
 
 ## Installation
 
-We have the pre-built binaries for Apple Silicon Macs and Debian 13, sid, Ubuntu 25.10 and Fedora 43 in the [latest release](https://github.com/SUNET/tugpgp/releases/tag/v0.3.1)
+We have the pre-built binaries for Apple Silicon Macs and Debian 13, Debian sid, Ubuntu 25.10, Ubuntu 26.04 and Fedora 45, Fedora 44, Almalinux 10 and Windows 11 (both x86_64 and aarch64 installers) in the [latest release](https://github.com/SUNET/tugpgp/releases/tag/latest)
 
-The page also has the OpenPGP signatures for anyone to verify against [Kushal's OpenPGP key](https://keys.openpgp.org/vks/v1/by-fingerprint/A85FF376759C994A8A1168D8D8219C8C43F6C5E1).
 
 ## User Guide
 
@@ -71,10 +70,10 @@ And then you will reach the final screen, click on "Create backup" and repeat th
 
 
 
-Next, you should import the newly generated key via the command into the tool of your choice.
+Next, you should import the newly generated key via the command into the tool of your choice. We suggest everyone to use [tumpa-cli](https://github.com/tumpaproject/tumpa-cli/blob/main/docs/usage.md) for everyday openpgp operations.
 
 ```
-$ gpg --import PATH_TO_YOUR_PUB_FILE
+$ tcli import PATH_TO_YOUR_PUB_FILE
 ```
 
 You will also your `ssh` public key in the home directory. Example:
